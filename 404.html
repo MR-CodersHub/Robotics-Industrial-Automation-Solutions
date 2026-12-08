@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Coordinate Not Found | RoboWorks Route Diagnostics</title>
+  <meta name="description" content="The requested RoboWorks endpoint is outside active workcell boundaries. Use route diagnostics or jump directly to core automation solutions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link id="bootstrap-css" rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('roboworks-theme') || 'dark';
+        var d = localStorage.getItem('roboworks-dir') || 'ltr';
+        document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+        document.documentElement.setAttribute('dir', d === 'rtl' ? 'rtl' : 'ltr');
+        if (d === 'rtl') {
+          var l = document.getElementById('bootstrap-css');
+          if (l) l.href = 'assets/vendor/bootstrap/bootstrap.rtl.min.css';
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="rw-skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+        <nav class="navbar navbar-expand-lg rw-navbar" aria-label="Primary Navigation">
+      <div class="container">
+        <a class="rw-brand" href="index.html">
+          <span class="rw-brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </span>
+          <span>
+            <span class="rw-brand-name">RoboWorks</span>
+            <span class="rw-brand-sub">Automation Systems</span>
+          </span>
+        </a>
+
+        <button class="navbar-toggler rw-navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#rwNavbarNav" aria-controls="rwNavbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+
+        <div class="collapse navbar-collapse rw-navbar-collapse" id="rwNavbarNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Service</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+
+          <div class="rw-utility-controls">
+            <button type="button" class="rw-toggle-btn" data-rw-theme-toggle aria-pressed="false">
+              <svg class="rw-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/>
+              </svg>
+              <svg class="rw-icon-moon d-none" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+              <span class="rw-theme-label">Light</span>
+            </button>
+            <button type="button" class="rw-toggle-btn" data-rw-dir-toggle aria-pressed="false" aria-label="Switch to RTL layout">
+              <span class="rw-dir-label">RTL</span>
+            </button>
+            <a href="index.html#home1-quote-section" class="btn btn-rw-primary btn-sm px-3 py-2">Request Quote</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION 1: 404 Error Telemetry Hero -->
+    <section class="rw-section rw-section-navy rw-grid-bg rw-hero-glow rw-hero-centered" style="--rw-hero-bg-image: url('assets/img/maintenance-support.jpg');">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="rw-eyebrow rw-eyebrow-orange mb-3">ERR_404 // ROUTE OUT OF ENVELOPE</span>
+            <h1 class="display-1 fw-bold text-white mb-2">404</h1>
+            <h2 class="h2 mb-3">Target Coordinate Outside Active Workcell Bounds</h2>
+            <p class="lead rw-text-muted mb-4">
+              The URL or engineering specification endpoint you requested could not be indexed. No systems are down—return to our home command center or run a route query below.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="index.html" class="btn btn-rw-primary">Return to Home 1 <span class="rw-dir-icon" aria-hidden="true">-&gt;</span></a>
+              <a href="contact.html" class="btn btn-rw-outline">Contact Engineering Desk</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="rw-media-frame rw-ratio-4x3 mb-3">
+              <img src="assets/img/team-integration.jpg" alt="RoboWorks integration engineer supporting diagnostics" width="1200" height="900">
+              <div class="rw-media-tag">ROUTE DIAGNOSTICS // SYSTEM RECOVERY</div>
+            </div>
+            <div class="rw-blueprint-panel p-4">
+              <div class="d-flex justify-content-between rw-mono small mb-3">
+                <span class="rw-text-blue">KINEMATIC PATH CHECK</span>
+                <span class="rw-text-orange">STATUS: BOUNDARY HALT</span>
+              </div>
+              <svg viewBox="0 0 460 220" class="w-100" role="img" aria-label="Robotic arm boundary halt telemetry illustration">
+                <rect width="460" height="220" rx="10" fill="#071120"/>
+                <circle cx="230" cy="110" r="84" fill="none" stroke="rgba(0,168,255,0.28)" stroke-width="1.5" stroke-dasharray="6 4"/>
+                <circle cx="230" cy="110" r="46" fill="none" stroke="rgba(255,90,31,0.35)" stroke-width="1.5"/>
+                <path d="M120 175 L195 110 L275 72 L345 48" fill="none" stroke="#00a8ff" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="195" cy="110" r="7" fill="#ffffff"/>
+                <circle cx="275" cy="72" r="7" fill="#ffffff"/>
+                <circle cx="345" cy="48" r="9" fill="#ff5a1f"/>
+                <text x="230" y="205" fill="#94a3b8" font-size="11" font-family="monospace" text-anchor="middle">SOFT-LIMIT TRIGGERED AT AXIS_TARGET [404] — SAFE STOP ACTIVE</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Interactive Route Diagnostic Locator -->
+    <section class="rw-section">
+      <div class="container">
+        <div class="max-w-800 mx-auto rw-reveal">
+          <div class="rw-card p-4 p-md-5">
+            <span class="rw-mono rw-text-blue">02 // ROUTE DIAGNOSTIC LOCATOR</span>
+            <h2 class="h3 mt-1 mb-3">Find the Right Automation Page Immediately</h2>
+            <form id="route-search-form" class="mb-3">
+              <div class="input-group">
+                <input type="search" class="form-control rw-form-control" placeholder="Type keywords: cobots, services, vision, blog, quote, detroit..." aria-label="Search RoboWorks pages">
+                <button type="submit" class="btn btn-rw-blue">Locate Page</button>
+              </div>
+            </form>
+            <div id="route-search-results">
+              <div class="small rw-text-muted">Suggested destinations: try typing <strong>services</strong>, <strong>cobots</strong>, <strong>ev</strong>, or <strong>quote</strong>.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Primary Navigation Directory -->
+    <section class="rw-section rw-section-alt rw-grid-bg">
+      <div class="container">
+        <div class="text-center mb-4 rw-reveal">
+          <span class="rw-eyebrow mb-2">03 // CORE DIRECTORY</span>
+          <h2 class="h2 mb-0">Jump Directly to Active Pages</h2>
+        </div>
+        <div class="row g-3 rw-reveal">
+          <div class="col-md-4 col-sm-6">
+            <a href="index.html" class="rw-card d-block text-decoration-none">
+              <div class="rw-mono rw-text-blue mb-1">01 // OVERVIEW</div>
+              <h3 class="h5 mb-1">Home 1 — Automation</h3>
+              <p class="small rw-text-muted mb-0">General automation capabilities, featured robotics &amp; RFQ.</p>
+            </a>
+          </div>
+          <div class="col-md-4 col-sm-6">
+            <a href="home-2.html" class="rw-card d-block text-decoration-none">
+              <div class="rw-mono rw-text-orange mb-1">02 // NICHE SYSTEMS</div>
+              <h3 class="h5 mb-1">Home 2 — Niche Robotics</h3>
+              <p class="small rw-text-muted mb-0">Industrial arms, cobots, digital twins &amp; smart factories.</p>
+            </a>
+          </div>
+          <div class="col-md-4 col-sm-6">
+            <a href="services.html" class="rw-card d-block text-decoration-none">
+              <div class="rw-mono rw-text-blue mb-1">03 // TURNKEY SCOPE</div>
+              <h3 class="h5 mb-1">Services Overview</h3>
+              <p class="small rw-text-muted mb-0">Integration, assembly lines, vision QA &amp; 24/7 SLAs.</p>
+            </a>
+          </div>
+          <div class="col-md-4 col-sm-6">
+            <a href="service-details.html" class="rw-card d-block text-decoration-none">
+              <div class="rw-mono rw-text-orange mb-1">04 // SPECIFICATIONS</div>
+              <h3 class="h5 mb-1">Service Details</h3>
+              <p class="small rw-text-muted mb-0">6-phase delivery process, PROFINET specs &amp; project ROI.</p>
+            </a>
+          </div>
+          <div class="col-md-4 col-sm-6">
+            <a href="blog.html" class="rw-card d-block text-decoration-none">
+              <div class="rw-mono rw-text-blue mb-1">05 // INSIGHTS</div>
+              <h3 class="h5 mb-1">Engineering Blog</h3>
+              <p class="small rw-text-muted mb-0">Technical whitepapers on robotics, AI vision &amp; AMRs.</p>
+            </a>
+          </div>
+          <div class="col-md-4 col-sm-6">
+            <a href="contact.html" class="rw-card d-block text-decoration-none">
+              <div class="rw-mono rw-text-orange mb-1">06 // INQUIRIES</div>
+              <h3 class="h5 mb-1">Contact &amp; Offices</h3>
+              <p class="small rw-text-muted mb-0">Direct quotation desk, global integration hubs &amp; support.</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Featured Robotics Capabilities Quick Snapshot -->
+    <section class="rw-section">
+      <div class="container">
+        <div class="row align-items-center g-4 rw-reveal">
+          <div class="col-lg-5">
+            <span class="rw-eyebrow mb-2">04 // CAPABILITY SNAPSHOT</span>
+            <h2 class="h3 mb-3">What We Engineer Every Day</h2>
+            <p class="small rw-text-muted mb-0">Explore our active robotic solutions across automotive welding, electronics assembly, CNC tending, and automated warehouse logistics.</p>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="rw-kpi-box">
+                  <div class="fw-bold">6-Axis Heavy Welding</div>
+                  <div class="small rw-text-muted">Up to 500 kg payload &bull; &plusmn;0.03 mm</div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="rw-kpi-box">
+                  <div class="fw-bold">Collaborative Robots</div>
+                  <div class="small rw-text-muted">ISO/TS 15066 force-limiting cells</div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="rw-kpi-box">
+                  <div class="fw-bold">AI Vision Inspection</div>
+                  <div class="small rw-text-muted">99.94% optical defect capture</div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="rw-kpi-box">
+                  <div class="fw-bold">AMR Logistics Fleets</div>
+                  <div class="small rw-text-muted">VDA 5050 warehouse automation</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Technical Support & Legacy Link Assistance -->
+    <section class="rw-section rw-section-alt">
+      <div class="container">
+        <div class="rw-hud-card p-4 p-md-5 rw-reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <span class="rw-mono rw-text-orange">05 // LEGACY DOCUMENTATION NOTICE</span>
+              <h2 class="h4 mt-1 mb-2">Followed an Older Technical Spec Link?</h2>
+              <p class="small rw-text-muted mb-0">Our documentation index was consolidated into the unified Service Details portal. Contact our support desk with your workcell serial number for direct EPLAN electrical schematics or PLC backups.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="service-details.html" class="btn btn-rw-blue">Open Service Specs</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Report Missing Endpoint Form -->
+    <section class="rw-section rw-section-navy rw-grid-bg">
+      <div class="container">
+        <div class="max-w-700 mx-auto rw-reveal">
+          <div class="rw-card p-4 p-md-5">
+            <span class="rw-mono rw-text-blue">06 // REPORT BROKEN LINK OR REQUEST HELP</span>
+            <h2 class="h4 mt-1 mb-3">Notify Web Engineering &amp; Support</h2>
+            <form id="report-404-form" data-rw-validate data-success-msg="Diagnostic report received. Our engineering desk will email the resource you were looking for.">
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <label class="rw-form-label" for="r404-email">Your Email *</label>
+                  <input type="email" id="r404-email" class="form-control rw-form-control" placeholder="name@company.com" required>
+                  <div class="invalid-feedback">Enter a valid email address.</div>
+                </div>
+                <div class="col-sm-6">
+                  <label class="rw-form-label" for="r404-resource">Missing Spec or Page *</label>
+                  <input type="text" id="r404-resource" class="form-control rw-form-control" placeholder="e.g. UR16e Datasheet" required data-minlength="3">
+                  <div class="invalid-feedback">Please describe what you needed.</div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-rw-primary w-100">Send Diagnostic Report</button>
+                </div>
+              </div>
+              <div data-rw-form-status></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="rw-footer">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom" style="border-color: rgba(148, 163, 184, 0.16) !important;">
+        <div class="col-lg-4">
+          <a class="rw-brand mb-3" href="index.html">
+            <span class="rw-brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg>
+            </span>
+            <span>
+              <span class="rw-brand-name text-white">RoboWorks</span>
+              <span class="rw-brand-sub">Automation Systems</span>
+            </span>
+          </a>
+          <p class="small text-secondary mb-3">Turnkey robotics integration, cobots, smart assembly lines, AI vision inspection, and 24/7 lifecycle plant automation across Detroit, Munich, and Singapore.</p>
+          <span class="rw-mono text-info">ISO 9001 &bull; ISO 10218-2 &bull; UL508A</span>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h6>Quick Links</h6>
+          <ul class="rw-footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home-2.html">Home 2</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Service</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h6>Company &amp; Insights</h6>
+          <ul class="rw-footer-list">
+            <li><a href="about.html">About RoboWorks</a></li>
+            <li><a href="blog.html">Engineering Blog</a></li>
+            <li><a href="blog-details.html">EV Battery Case Study</a></li>
+            <li><a href="coming-soon.html">Portal Upgrade Status</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h6>24/7 Engineering Desk</h6>
+          <ul class="rw-footer-list small">
+            <li><span class="text-white">Support:</span> +1 (248) 555-0194</li>
+            <li><span class="text-white">Email:</span> engineering@roboworks-automation.example</li>
+            <li><a href="contact.html">Contact &amp; Quotation Form</a></li>
+            <li><a href="404.html">Route Diagnostics (404)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-3 gap-2 small text-secondary">
+        <span>&copy; 2026 RoboWorks Industrial Automation Solutions. All rights reserved.</span>
+        <span class="rw-mono">MODE: <span data-rw-dir-indicator>LTR</span> &bull; PRECISION ENGINEERED</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

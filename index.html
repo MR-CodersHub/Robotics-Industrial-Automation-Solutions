@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RoboWorks | Robotics &amp; General Industrial Automation Solutions</title>
+  <meta name="description" content="RoboWorks delivers turnkey industrial robotics integration, collaborative robots, automated assembly lines, AI vision inspection, and 24/7 plant automation support.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link id="bootstrap-css" rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('roboworks-theme') || 'dark';
+        var d = localStorage.getItem('roboworks-dir') || 'ltr';
+        document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+        document.documentElement.setAttribute('dir', d === 'rtl' ? 'rtl' : 'ltr');
+        if (d === 'rtl') {
+          var l = document.getElementById('bootstrap-css');
+          if (l) l.href = 'assets/vendor/bootstrap/bootstrap.rtl.min.css';
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="rw-skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+        <nav class="navbar navbar-expand-lg rw-navbar" aria-label="Primary Navigation">
+      <div class="container">
+        <a class="rw-brand" href="index.html">
+          <span class="rw-brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </span>
+          <span>
+            <span class="rw-brand-name">RoboWorks</span>
+            <span class="rw-brand-sub">Automation Systems</span>
+          </span>
+        </a>
+
+        <button class="navbar-toggler rw-navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#rwNavbarNav" aria-controls="rwNavbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+
+        <div class="collapse navbar-collapse rw-navbar-collapse" id="rwNavbarNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Service</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+
+          <div class="rw-utility-controls">
+            <button type="button" class="rw-toggle-btn" data-rw-theme-toggle aria-pressed="false">
+              <svg class="rw-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/>
+              </svg>
+              <svg class="rw-icon-moon d-none" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+              <span class="rw-theme-label">Light</span>
+            </button>
+            <button type="button" class="rw-toggle-btn" data-rw-dir-toggle aria-pressed="false" aria-label="Switch to RTL layout">
+              <span class="rw-dir-label">RTL</span>
+            </button>
+            <a href="index.html#home1-quote-section" class="btn btn-rw-primary btn-sm px-3 py-2">Request Quote</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION 1: Futuristic Engineering Hero -->
+    <section class="rw-section rw-section-navy rw-grid-bg rw-hero-glow rw-hero-centered" style="--rw-hero-bg-image: url('assets/img/hero-factory-floor.jpg');">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="rw-eyebrow mb-3">
+              <span class="rw-pulse-dot" aria-hidden="true"></span>
+              SYS-INTEGRATOR // ISO 10218-2 CERTIFIED
+            </span>
+            <h1 class="display-4 fw-bold mb-3">Precision Robotics for Autonomous Industry</h1>
+            <p class="lead rw-text-muted mb-4">
+              RoboWorks architects, integrates, and commissions turnkey industrial robotic arms, human-safe cobots, automated assembly lines, and smart warehouse fleets engineered for continuous lights-out manufacturing.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mb-4">
+              <a href="#home1-quote-section" class="btn btn-rw-primary">
+                Request Engineering Quote
+                <span class="rw-dir-icon" aria-hidden="true">-&gt;</span>
+              </a>
+              <a href="home-2.html" class="btn btn-rw-outline">
+                Explore Niche Robotics
+              </a>
+            </div>
+            <div class="row g-3 pt-2">
+              <div class="col-sm-4 col-6">
+                <div class="rw-kpi-box">
+                  <div class="rw-kpi-value">99.8%</div>
+                  <div class="rw-mono rw-text-muted">CELL AVAILABILITY</div>
+                </div>
+              </div>
+              <div class="col-sm-4 col-6">
+                <div class="rw-kpi-box">
+                  <div class="rw-kpi-value">420+</div>
+                  <div class="rw-mono rw-text-muted">SYSTEMS DEPLOYED</div>
+                </div>
+              </div>
+              <div class="col-sm-4 col-12">
+                <div class="rw-kpi-box">
+                  <div class="rw-kpi-value">&plusmn;0.02 mm</div>
+                  <div class="rw-mono rw-text-muted">MOTION REPEATABILITY</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="rw-media-frame rw-ratio-16x10">
+              <img src="assets/img/hero-robot-arm.jpg" alt="High-precision industrial robotic arm operating precision factory machinery" width="1280" height="800">
+              <div class="rw-media-tag">CELL-01 // 6-AXIS KINEMATICS &bull; ETHERCAT 1 kHz SYNC</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Company Introduction & Engineering Philosophy -->
+    <section class="rw-section">
+      <div class="container">
+        <div class="row align-items-center g-5 rw-reveal">
+          <div class="col-lg-6 order-2 order-lg-1">
+            <div class="rw-media-frame rw-ratio-16x10">
+              <img src="assets/img/robotic-arm-closeup.jpg" alt="Close-up of industrial robotic arm end effector" width="1280" height="800">
+              <div class="rw-media-tag">TURNKEY COMMISSIONING // ZERO-DOWNTIME CUTOVER</div>
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2">
+            <span class="rw-eyebrow mb-3">02 // ENGINEERING FOUNDATION</span>
+            <h2 class="h1 mb-3">Bridging Mechanical Precision with Intelligent Factory Control</h2>
+            <p class="rw-text-muted mb-4">
+              Since 2012, RoboWorks has partnered with Tier-1 automotive manufacturers, cleanroom electronics fabs, heavy discrete machining plants, and automated distribution centers to replace manual bottlenecks with deterministic, scalable automation.
+            </p>
+            <div class="row g-3 mb-4">
+              <div class="col-sm-6">
+                <div class="rw-hud-card p-3 h-100">
+                  <div class="rw-mono rw-text-blue mb-1">PLATFORM AGNOSTIC</div>
+                  <p class="small rw-text-muted mb-0">Certified integration across FANUC, KUKA, ABB, Yaskawa, and Universal Robots platforms.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="rw-hud-card p-3 h-100">
+                  <div class="rw-mono rw-text-orange mb-1">FULL LIFECYCLE SLA</div>
+                  <p class="small rw-text-muted mb-0">UL508A control panels, 3D digital twin validation, operator training, and 24/7 field support.</p>
+                </div>
+              </div>
+            </div>
+            <a href="about.html" class="btn btn-rw-blue">
+              Discover Our Engineering Story
+              <span class="rw-dir-icon" aria-hidden="true">-&gt;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Featured Robotics Showcase (Interactive Filterable Grid) -->
+    <section class="rw-section rw-section-alt rw-grid-bg" data-rw-filter-scope="robotics">
+      <div class="container">
+        <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 mb-4 rw-reveal">
+          <div>
+            <span class="rw-eyebrow mb-2">03 // FEATURED ROBOTICS FLEET</span>
+            <h2 class="h1 mb-0">Engineered Workcells Across Every Payload</h2>
+          </div>
+          <div class="rw-filter-group" role="group" aria-label="Filter robotic systems">
+            <button type="button" class="rw-filter-btn active" data-filter-value="all">All Systems</button>
+            <button type="button" class="rw-filter-btn" data-filter-value="6-axis">6-Axis Arms</button>
+            <button type="button" class="rw-filter-btn" data-filter-value="cobot">Cobots</button>
+            <button type="button" class="rw-filter-btn" data-filter-value="amr">AMRs &amp; Material</button>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3" data-filter-category="6-axis">
+            <article class="rw-hud-card h-100 d-flex flex-column">
+              <div class="rw-ratio-16x10 overflow-hidden bg-dark">
+                <img src="assets/img/warehouse-asrs.jpg" alt="Automated storage and retrieval system in a smart warehouse" class="w-100 h-100 object-fit-cover">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="rw-mono rw-text-orange mb-1">6-AXIS ARTICULATED</span>
+                <h3 class="h5 mb-2">RW-Titan Heavy Weld &amp; CNC</h3>
+                <p class="small rw-text-muted flex-grow-1">High-stiffness arms for automotive spot welding, laser brazing, and heavy cast-alloy machine tending.</p>
+                <div class="border-top pt-3 mt-2 d-flex justify-content-between small rw-mono" style="border-color: var(--rw-border) !important;">
+                  <span>Payload: 250 kg</span>
+                  <span>Reach: 3.1 m</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3" data-filter-category="cobot">
+            <article class="rw-hud-card h-100 d-flex flex-column">
+              <div class="rw-ratio-16x10 overflow-hidden bg-dark">
+                <img src="assets/img/cobot-palletizer.png" alt="Collaborative robot palletizing system at work" class="w-100 h-100 object-fit-cover">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="rw-mono rw-text-blue mb-1">COLLABORATIVE ROBOT</span>
+                <h3 class="h5 mb-2">RW-Synergy Cobot Station</h3>
+                <p class="small rw-text-muted flex-grow-1">ISO/TS 15066 force-torque sensing cobots engineered to share assembly tasks safely beside human operators.</p>
+                <div class="border-top pt-3 mt-2 d-flex justify-content-between small rw-mono" style="border-color: var(--rw-border) !important;">
+                  <span>Payload: 16 kg</span>
+                  <span>Force: &le;140 N</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3" data-filter-category="6-axis">
+            <article class="rw-hud-card h-100 d-flex flex-column">
+              <div class="rw-ratio-16x10 overflow-hidden bg-dark">
+                <img src="assets/img/quality-inspection.jpg" alt="Automated quality inspection station" class="w-100 h-100 object-fit-cover">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="rw-mono rw-text-blue mb-1">SCARA &amp; SMT PRECISION</span>
+                <h3 class="h5 mb-2">RW-Micro Electronics Cell</h3>
+                <p class="small rw-text-muted flex-grow-1">Ultra-fast cleanroom pick-and-place and vision-aligned PCB dispensing with sub-pixel optical feedback.</p>
+                <div class="border-top pt-3 mt-2 d-flex justify-content-between small rw-mono" style="border-color: var(--rw-border) !important;">
+                  <span>Rate: 140 ppm</span>
+                  <span>&plusmn;0.01 mm</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3" data-filter-category="amr">
+            <article class="rw-hud-card h-100 d-flex flex-column">
+              <div class="rw-ratio-16x10 overflow-hidden bg-dark">
+                <img src="assets/img/robot-arm-production.jpg" alt="Robotic arm operating on production line" class="w-100 h-100 object-fit-cover">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="rw-mono rw-text-orange mb-1">AUTONOMOUS FLEET</span>
+                <h3 class="h5 mb-2">RW-OmniTrack AMR &amp; AGV</h3>
+                <p class="small rw-text-muted flex-grow-1">LiDAR SLAM autonomous mobile transport platforms synchronized with WMS inventory and robotic palletizers.</p>
+                <div class="border-top pt-3 mt-2 d-flex justify-content-between small rw-mono" style="border-color: var(--rw-border) !important;">
+                  <span>Payload: 1,500 kg</span>
+                  <span>VDA 5050</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: End-to-End Automation Capabilities -->
+    <section class="rw-section">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto mb-5 rw-reveal">
+          <span class="rw-eyebrow mb-2">04 // AUTOMATION CAPABILITIES</span>
+          <h2 class="h1 mb-3">Full-Stack Industrial Engineering Architecture</h2>
+          <p class="rw-text-muted mb-0">From mechanical End-of-Arm Tooling (EOAT) to cloud OEE telemetry, every discipline executes under one roof.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 rw-reveal">
+            <div class="rw-card">
+              <div class="rw-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3"/></svg>
+              </div>
+              <h3 class="h5 mb-2">PLC, SCADA &amp; Motion Control</h3>
+              <p class="small rw-text-muted mb-3">Deterministic control cabinets built in Siemens TIA Portal, Rockwell Studio 5000, and Beckhoff TwinCAT with PROFINET/EtherCAT safety buses.</p>
+              <span class="rw-mono rw-text-blue">IEC 61131-3 &bull; UL508A</span>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 rw-reveal">
+            <div class="rw-card">
+              <div class="rw-icon-box rw-icon-box-orange" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
+              <h3 class="h5 mb-2">AI Machine Vision &amp; Quality QA</h3>
+              <p class="small rw-text-muted mb-3">High-speed 2D/3D structured-light optical inspection for weld integrity, surface defects, OCR serialization, and automated reject diversion.</p>
+              <span class="rw-mono rw-text-orange">99.94% CAPTURE RATE</span>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 rw-reveal">
+            <div class="rw-card">
+              <div class="rw-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17l6-6-6-6M12 19h8"/></svg>
+              </div>
+              <h3 class="h5 mb-2">Assembly Line &amp; EOAT Tooling</h3>
+              <p class="small rw-text-muted mb-3">Custom vacuum, magnetic, and servo-electric grippers paired with precision rotary indexers and torque-controlled fastening spindles.</p>
+              <span class="rw-mono rw-text-blue">CUSTOM CAD &bull; FEA</span>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 rw-reveal">
+            <div class="rw-card">
+              <div class="rw-icon-box rw-icon-box-orange" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+              </div>
+              <h3 class="h5 mb-2">Material Handling &amp; Palletizing</h3>
+              <p class="small rw-text-muted mb-3">High-bay AS/RS racking, mixed-SKU vision depalletizing, and seamless AMR logistics linking receiving docks directly to production lines.</p>
+              <span class="rw-mono rw-text-orange">UP TO 1,200 BOXES/HR</span>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 rw-reveal">
+            <div class="rw-card">
+              <div class="rw-icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              </div>
+              <h3 class="h5 mb-2">Digital Twin &amp; Offline Simulation</h3>
+              <p class="small rw-text-muted mb-3">Virtual commissioning, reach envelope checks, and cycle-time optimization before steel is cut—cutting field install duration by 45%.</p>
+              <span class="rw-mono rw-text-blue">OPC-UA &bull; KINEMATICS</span>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 rw-reveal">
+            <div class="rw-card">
+              <div class="rw-icon-box rw-icon-box-orange" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </div>
+              <h3 class="h5 mb-2">Technical Support &amp; Maintenance</h3>
+              <p class="small rw-text-muted mb-3">24/7 remote diagnostics, predictive gearbox wear alerts, spare parts SLA stocking, and legacy robot cell controller retrofits.</p>
+              <span class="rw-mono rw-text-orange">&lt; 4 HR RESPONSE SLA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <a href="services.html" class="btn btn-rw-outline">View All Automation Services <span class="rw-dir-icon" aria-hidden="true">-&gt;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Completed Project Highlights -->
+    <section class="rw-section rw-section-alt">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-5 rw-reveal">
+          <div>
+            <span class="rw-eyebrow rw-eyebrow-orange mb-2">05 // COMPLETED DEPLOYMENTS</span>
+            <h2 class="h1 mb-0">Proven Production Impact Across Key Sectors</h2>
+          </div>
+          <a href="service-details.html" class="btn btn-rw-blue">Inspect Technical Specifications</a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 rw-reveal">
+            <article class="rw-hud-card h-100 d-flex flex-column">
+              <div class="rw-ratio-16x10 overflow-hidden bg-dark">
+                <img src="assets/img/welding-robots.jpg" alt="Robotic welding line in automotive factory" class="w-100 h-100 object-fit-cover">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="rw-mono rw-text-orange mb-1">AUTOMOTIVE &amp; EV // DETROIT</span>
+                <h3 class="h5 mb-2">EV Battery Tray Welding &amp; Assembly Line</h3>
+                <p class="small rw-text-muted flex-grow-1">Integrated 14 six-axis spot &amp; laser welding robots with inline 3D seam vision for a Tier-1 EV supplier.</p>
+                <div class="row g-2 pt-3 border-top mt-2 text-center" style="border-color: var(--rw-border) !important;">
+                  <div class="col-4">
+                    <div class="fw-bold rw-text-blue">+42%</div>
+                    <div class="small rw-text-muted">OEE Gain</div>
+                  </div>
+                  <div class="col-4">
+                    <div class="fw-bold rw-text-orange">14 mo</div>
+                    <div class="small rw-text-muted">Full ROI</div>
+                  </div>
+                  <div class="col-4">
+                    <div class="fw-bold">42 JPH</div>
+                    <div class="small rw-text-muted">Line Rate</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 rw-reveal">
+            <article class="rw-hud-card h-100 d-flex flex-column">
+              <div class="rw-ratio-16x10 overflow-hidden bg-dark">
+                <img src="assets/img/cleanroom-semicon.jpg" alt="Cleanroom semiconductor manufacturing automation" class="w-100 h-100 object-fit-cover">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="rw-mono rw-text-blue mb-1">ELECTRONICS &amp; PCB // MUNICH</span>
+                <h3 class="h5 mb-2">ISO Class 5 Cleanroom Test &amp; AOI Cell</h3>
+                <p class="small rw-text-muted flex-grow-1">Deployed dual cleanroom SCARA manipulators paired with telecentric defect screening cameras.</p>
+                <div class="row g-2 pt-3 border-top mt-2 text-center" style="border-color: var(--rw-border) !important;">
+                  <div class="col-4">
+                    <div class="fw-bold rw-text-blue">99.94%</div>
+                    <div class="small rw-text-muted">QA Yield</div>
+                  </div>
+                  <div class="col-4">
+                    <div class="fw-bold rw-text-orange">-68%</div>
+                    <div class="small rw-text-muted">Scrap Cut</div>
+                  </div>
+                  <div class="col-4">
+                    <div class="fw-bold">0.85 s</div>
+                    <div class="small rw-text-muted">Cycle Time</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 rw-reveal">
+            <article class="rw-hud-card h-100 d-flex flex-column">
+              <div class="rw-ratio-16x10 overflow-hidden bg-dark">
+                <img src="assets/img/warehouse-shelves.jpg" alt="Automated warehouse shelving and storage systems" class="w-100 h-100 object-fit-cover">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="rw-mono rw-text-orange mb-1">WAREHOUSING // SINGAPORE</span>
+                <h3 class="h5 mb-2">Autonomous Mixed-SKU Fulfillment Hub</h3>
+                <p class="small rw-text-muted flex-grow-1">Commissioned 36 SLAM mobile robots and dual vision-guided gantry palletizers tied to plant WMS.</p>
+                <div class="row g-2 pt-3 border-top mt-2 text-center" style="border-color: var(--rw-border) !important;">
+                  <div class="col-4">
+                    <div class="fw-bold rw-text-blue">2.8x</div>
+                    <div class="small rw-text-muted">Pick Speed</div>
+                  </div>
+                  <div class="col-4">
+                    <div class="fw-bold rw-text-orange">24/7</div>
+                    <div class="small rw-text-muted">Run Duty</div>
+                  </div>
+                  <div class="col-4">
+                    <div class="fw-bold">99.9%</div>
+                    <div class="small rw-text-muted">Order Acc.</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Quotation & Technical Assessment CTA -->
+    <section id="home1-quote-section" class="rw-section rw-section-navy rw-grid-bg">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 rw-reveal">
+            <span class="rw-eyebrow rw-eyebrow-orange mb-3">06 // PROJECT SCOPING &amp; RFQ</span>
+            <h2 class="h1 mb-3">Launch Your Next Automation Workcell</h2>
+            <p class="rw-text-muted mb-4">
+              Share your target cycle time, payload envelope, and facility constraints. Within 24 hours, a RoboWorks applications engineer will prepare a preliminary layout, throughput estimate, and ROI model.
+            </p>
+            <ul class="list-unstyled d-grid gap-3 mb-0">
+              <li class="d-flex gap-3 align-items-start">
+                <span class="rw-step-badge">01</span>
+                <div>
+                  <strong class="d-block text-white">Cycle Time &amp; Reach Feasibility</strong>
+                  <span class="small rw-text-muted">CAD simulation verifying collision-free robot reach and Takt alignment.</span>
+                </div>
+              </li>
+              <li class="d-flex gap-3 align-items-start">
+                <span class="rw-step-badge">02</span>
+                <div>
+                  <strong class="d-block text-white">Safety &amp; Payback Architecture</strong>
+                  <span class="small rw-text-muted">ISO 10218 / TS 15066 risk scoping with 12–18 month capital payback modeling.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-7 rw-reveal">
+            <div class="rw-card p-4 p-md-5">
+              <h3 class="h4 mb-3">Request Automation Quotation</h3>
+              <form id="home1-quote-form" data-rw-validate data-success-msg="Your quotation request has been assigned to a RoboWorks Applications Engineer for review within 24 hours.">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="rw-form-label" for="h1-name">Full Name *</label>
+                    <input type="text" id="h1-name" class="form-control rw-form-control" placeholder="e.g. Marcus Vance" required data-minlength="2">
+                    <div class="invalid-feedback">Please enter your full name.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="rw-form-label" for="h1-email">Work Email *</label>
+                    <input type="email" id="h1-email" class="form-control rw-form-control" placeholder="name@company.com" required>
+                    <div class="invalid-feedback">Please enter a valid corporate email address.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="rw-form-label" for="h1-industry">Industry Sector *</label>
+                    <select id="h1-industry" class="form-select rw-form-select" required>
+                      <option value="">Select sector...</option>
+                      <option value="automotive">Automotive &amp; EV Powertrain</option>
+                      <option value="electronics">Electronics &amp; Semiconductor</option>
+                      <option value="manufacturing">Discrete &amp; CNC Manufacturing</option>
+                      <option value="warehousing">Warehousing &amp; Logistics</option>
+                    </select>
+                    <div class="invalid-feedback">Select an industry sector.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="rw-form-label" for="h1-scope">Primary Automation Need *</label>
+                    <select id="h1-scope" class="form-select rw-form-select" required>
+                      <option value="">Select automation scope...</option>
+                      <option value="6axis">Turnkey 6-Axis Robotics Cell</option>
+                      <option value="cobot">Collaborative Robot (Cobot) Integration</option>
+                      <option value="assembly">Automated Assembly Line</option>
+                      <option value="vision">AI Machine Vision &amp; QA</option>
+                      <option value="amr">AMR / Material Handling Fleet</option>
+                    </select>
+                    <div class="invalid-feedback">Select an automation scope.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="rw-form-label" for="h1-notes">Target Payload, Cycle Rate or Notes *</label>
+                    <textarea id="h1-notes" rows="3" class="form-control rw-form-control" placeholder="Describe part weight, desired parts-per-minute, or floor constraints..." required data-minlength="10"></textarea>
+                    <div class="invalid-feedback">Please share at least 10 characters about your application.</div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-rw-primary w-100">
+                      Submit Technical Quotation Request
+                      <span class="rw-dir-icon" aria-hidden="true">-&gt;</span>
+                    </button>
+                  </div>
+                </div>
+                <div data-rw-form-status></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="rw-footer">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom" style="border-color: rgba(148, 163, 184, 0.16) !important;">
+        <div class="col-lg-4">
+          <a class="rw-brand mb-3" href="index.html">
+            <span class="rw-brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg>
+            </span>
+            <span>
+              <span class="rw-brand-name text-white">RoboWorks</span>
+              <span class="rw-brand-sub">Automation Systems</span>
+            </span>
+          </a>
+          <p class="small text-secondary mb-3">Turnkey robotics integration, cobots, smart assembly lines, AI vision inspection, and 24/7 lifecycle plant automation across Detroit, Munich, and Singapore.</p>
+          <span class="rw-mono text-info">ISO 9001 &bull; ISO 10218-2 &bull; UL508A</span>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h6>Quick Links</h6>
+          <ul class="rw-footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home-2.html">Home 2</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Service</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h6>Company &amp; Insights</h6>
+          <ul class="rw-footer-list">
+            <li><a href="about.html">About RoboWorks</a></li>
+            <li><a href="blog.html">Engineering Blog</a></li>
+            <li><a href="blog-details.html">EV Battery Case Study</a></li>
+            <li><a href="coming-soon.html">Portal Upgrade Status</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h6>24/7 Engineering Desk</h6>
+          <ul class="rw-footer-list small">
+            <li><span class="text-white">Support:</span> +1 (248) 555-0194</li>
+            <li><span class="text-white">Email:</span> engineering@roboworks-automation.example</li>
+            <li><a href="contact.html">Contact &amp; Quotation Form</a></li>
+            <li><a href="404.html">Route Diagnostics (404)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-3 gap-2 small text-secondary">
+        <span>&copy; 2026 RoboWorks Industrial Automation Solutions. All rights reserved.</span>
+        <span class="rw-mono">MODE: <span data-rw-dir-indicator>LTR</span> &bull; PRECISION ENGINEERED</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
